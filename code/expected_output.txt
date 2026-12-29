@@ -1,0 +1,9 @@
+rijksmuseum_RP-F-F20247    nordiska_NMA.0040218   agree  241 of  316, cover 28% of the frame, median residual 0.59 px, largest zone shift 0.19 px
+rijksmuseum_RP-F-F20248    nordiska_NMA.0040161   agree  184 of  244, cover 28% of the frame, median residual 0.72 px, largest zone shift 0.30 px
+rijksmuseum_RP-F-F24925    nordiska_NMA.0042851   agree  186 of  254, cover 12% of the frame, median residual 0.59 px, largest zone shift 0.28 px
+mares_S-21905              bnf_DeVinck-16665      agree  145 of  237, cover 35% of the frame, median residual 0.60 px, largest zone shift 0.59 px
+mares_S-10588              girona_101066          agree 1130 of 1206, cover 58% of the frame, median residual 0.76 px, largest zone shift 1.36 px
+controls: 40 mismatched pairs, agreeing points: median 4; the three largest:
+   22 points covering 2.6% of the frame: nordiska_NMA.0040161 / nordiska_NMA.0040218
+   6 points covering 22.3% of the frame: rijksmuseum_RP-F-F20247 / rijksmuseum_RP-F-F24925
+   6 points covering 7.8% of the frame: girona_101066 / rijksmuseum_RP-F-F24925

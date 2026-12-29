@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:ns1="http://kulturarvsdata.se/ksamsok#" xmlns:ns2="http://xmlns.com/foaf/0.1/">
+  <ns1:Entity rdf:about="http://kulturarvsdata.se/nomu/photo/NMA0042851">
+    <ns1:lastChangedDate>2025-04-04</ns1:lastChangedDate>
+    <ns1:itemKeyWord>Motivkategori : Porträtt</ns1:itemKeyWord>
+    <ns1:mediaType rdf:resource="http://kulturarvsdata.se/resurser/MediaType#image/jpeg"/>
+    <ns1:itemSuperType rdf:resource="http://kulturarvsdata.se/resurser/EntitySuperType#object"/>
+    <ns1:context>
+      <ns1:Context>
+        <ns2:title>Fotograf</ns2:title>
+        <ns2:name>Eurenius &amp; Quist</ns2:name>
+        <ns1:fromTime>1867-01-01</ns1:fromTime>
+        <ns1:contextType rdf:resource="http://kulturarvsdata.se/resurser/ContextType#produce"/>
+        <ns1:contextSuperType rdf:resource="http://kulturarvsdata.se/resurser/ContextSuperType#create"/>
+        <ns1:contextLabel>Fotografering</ns1:contextLabel>
+      </ns1:Context>
+    </ns1:context>
+    <ns1:url>https://digitaltmuseum.se/021015706394</ns1:url>
+    <ns1:itemLabel>Höstflicka från Herrestad i Skåne. Dräktdocka med huvud skulpterat av C A Söderman, visad på världsutställningen i Paris 1867.</ns1:itemLabel>
+    <ns1:serviceOrganization>nomu</ns1:serviceOrganization>
+    <ns1:itemKeyWord>Kläder : Folkdräkt</ns1:itemKeyWord>
+    <ns1:itemNumber>
+      <ns1:ItemNumber>
+        <ns1:type>Identifikationsnummer</ns1:type>
+        <ns1:number>NMA.0042851</ns1:number>
+      </ns1:ItemNumber>
+    </ns1:itemNumber>
+    <ns1:itemKeyWord>Jordbruksarbete</ns1:itemKeyWord>
+    <ns1:serviceName>photo</ns1:serviceName>
+    <ns1:image>
+      <ns1:Image>
+        <ns1:thumbnailSource>https://ems.dimu.org/image/012uP1NB3kr1?dimension=145x105</ns1:thumbnailSource>
+        <ns1:mediaType>http://kulturarvsdata.se/resurser/MediaType#image/jpeg</ns1:mediaType>
+        <ns1:mediaLicenseUrl rdf:resource="http://creativecommons.org/licenses/mark/1.0/"/>
+        <ns1:mediaLicense rdf:resource="http://kulturarvsdata.se/resurser/License#pdmark"/>
+        <ns1:lowresSource>https://ems.dimu.org/image/012uP1NB3kr1?dimension=600x600</ns1:lowresSource>
+        <ns1:highresSource>https://ems.dimu.org/image/012uP1NB3kr1?dimension=1200x1200</ns1:highresSource>
+        <ns1:byline>Eurenius &amp; Quist</ns1:byline>
+      </ns1:Image>
+    </ns1:image>
+    <ns1:serviceOrganizationFull>Nordiska museet</ns1:serviceOrganizationFull>
+    <ns1:dataQuality rdf:resource="http://kulturarvsdata.se/resurser/DataQuality#raw"/>
+    <ns1:subject rdf:resource="http://kulturarvsdata.se/resurser/Subject#culturalHistory"/>
+    <ns1:buildDate>2026-12-22</ns1:buildDate>
+    <ns1:itemMaterial>
+      <ns1:ItemMaterial>
+        <ns1:material>Positiv kopia</ns1:material>
+      </ns1:ItemMaterial>
+    </ns1:itemMaterial>
+    <ns1:itemLicense rdf:resource="http://kulturarvsdata.se/resurser/License#cc0"/>
+    <ns1:mediaType rdf:resource="http://kulturarvsdata.se/resurser/MediaType#text/plain"/>
+    <ns1:itemMaterial>
+      <ns1:ItemMaterial>
+        <ns1:material>Digital bild</ns1:material>
+      </ns1:ItemMaterial>
+    </ns1:itemMaterial>
+    <ns1:collection>Nordiska museets arkiv</ns1:collection>
+    <ns1:itemName>
+      <ns1:ItemName>
+        <ns1:type>Motiv</ns1:type>
+        <ns1:name>Höstflicka från Herrestad i Skåne. Dräktdocka med huvud skulpterat av C A Söderman, visad på världsutställningen i Paris 1867.</ns1:name>
+      </ns1:ItemName>
+    </ns1:itemName>
+    <ns1:itemLicenseUrl rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/"/>
+    <ns1:itemKeyWord>Kvinna</ns1:itemKeyWord>
+    <ns1:thumbnail>https://ems.dimu.org/image/012uP1NB3kr1?dimension=145x105</ns1:thumbnail>
+    <ns1:ksamsokVersion>1.1</ns1:ksamsokVersion>
+    <ns1:presentation rdf:parseType="Literal"><pres:item xmlns:pres="http://kulturarvsdata.se/presentation#"><pres:id>idOwner=S-NM&amp;idIdentifier=NMA.0042851</pres:id><pres:entityUri>http://kulturarvsdata.se/nomu/photo/NMA0042851</pres:entityUri><pres:dataQuality>Rådata</pres:dataQuality><pres:type>Photo</pres:type><pres:idLabel>NMA.0042851</pres:idLabel><pres:itemLabel>Höstflicka från Herrestad i Skåne. Dräktdocka med huvud skulpterat av C A Söderman, visad på världsutställningen i Paris 1867.</pres:itemLabel><pres:tag>Kvinna</pres:tag><pres:tag>Jordbruksarbete</pres:tag><pres:tag>Motivkategori : Porträtt</pres:tag><pres:tag>Kläder : Folkdräkt</pres:tag><pres:tag>Kläder : Huvudbonad</pres:tag><pres:context><pres:event>Fotografering</pres:event><pres:timeLabel>1867</pres:timeLabel><pres:nameLabel>Fotograf: Eurenius &amp; Quist</pres:nameLabel></pres:context><pres:image><pres:src type="thumbnail">https://ems.dimu.org/image/012uP1NB3kr1?dimension=145x105</pres:src><pres:src type="lowres">https://ems.dimu.org/image/012uP1NB3kr1?dimension=600x600</pres:src><pres:src type="highres">https://ems.dimu.org/image/012uP1NB3kr1?dimension=1200x1200</pres:src><pres:mediaLicense>http://kulturarvsdata.se/resurser/License#pdmark</pres:mediaLicense><pres:mediaLicenseUrl>http://creativecommons.org/licenses/mark/1.0/</pres:mediaLicenseUrl><pres:byline>Eurenius &amp; Quist</pres:byline></pres:image><pres:representations><pres:representation format="XML">http://kulturarvsdata.se/nomu/photo/xml/NMA0042851</pres:representation><pres:representation format="HTML">http://kulturarvsdata.se/nomu/photo/html/NMA0042851</pres:representation><pres:representation format="RDF">http://kulturarvsdata.se/nomu/photo/rdf/NMA0042851</pres:representation></pres:representations><pres:organization>Nordiska museet</pres:organization><pres:organizationShort>nomu</pres:organizationShort><pres:service>photo</pres:service><pres:version>1.1</pres:version><pres:buildDate>2026-12-22</pres:buildDate></pres:item></ns1:presentation>
+    <ns1:itemType rdf:resource="http://kulturarvsdata.se/resurser/EntityType#photo"/>
+    <ns1:itemKeyWord>Kläder : Huvudbonad</ns1:itemKeyWord>
+    <ns1:itemDescription>
+      <ns1:ItemDescription>
+        <ns1:type>Motiv</ns1:type>
+        <ns1:desc>Höstflicka från Herrestad i Skåne. Dräktdocka med huvud skulpterat av C A Söderman, visad på världsutställningen i Paris 1867.</ns1:desc>
+      </ns1:ItemDescription>
+    </ns1:itemDescription>
+  </ns1:Entity>
+</rdf:RDF>

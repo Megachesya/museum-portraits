@@ -1,0 +1,15 @@
+file,shows,source,licence,changes
+overlay_RP-F-F20247.jpg,RP-F-F20247 and NMA.0040218,Rijksmuseum; Nordiska museet,Public Domain Mark (both),"scaled, mapped, coloured overlay"
+overlay_RP-F-F20248.jpg,RP-F-F20248 and NMA.0040161,Rijksmuseum; Nordiska museet,Public Domain Mark; CC0 1.0,"scaled, mapped, coloured overlay"
+overlay_RP-F-F24925.jpg,RP-F-F24925 and NMA.0042851,Rijksmuseum; Nordiska museet,Public Domain Mark (both),"scaled, mapped, coloured overlay"
+overlay_S-21905.jpg,MFM S-21905 and De Vinck 16665,Museu Frederic Marès; Bibliothèque nationale de France via Wikimedia Commons,CC BY-NC 4.0; public domain,"scaled, mapped, coloured overlay"
+overlay_S-10588.jpg,MFM S-10588 and 101066,Museu Frederic Marès; Ajuntament de Girona via Europeana,CC BY-NC 4.0; public domain,"scaled, mapped, coloured overlay"
+devos_schematic.png,diagram of the two panels,own drawing,CC BY 4.0,
+../data/images/rijksmuseum_*.jpg,cards RP-F-F20247 RP-F-F20248 RP-F-F24925,Rijksmuseum,Public Domain Mark,none
+../data/images/nordiska_NMA.0040218.jpg,NMA.0040218,Nordiska museet,Public Domain Mark,none
+../data/images/nordiska_NMA.0040161.jpg,NMA.0040161,Nordiska museet,CC0 1.0,none
+../data/images/nordiska_NMA.0042851.jpg,NMA.0042851,Nordiska museet,Public Domain Mark,none
+../data/images/mares_S-21905.jpg,S-21905,Museu Frederic Marès,CC BY-NC 4.0,none
+../data/images/mares_S-10588.jpg,S-10588,Museu Frederic Marès,CC BY-NC 4.0,none
+../data/images/bnf_DeVinck-16665.jpg,De Vinck 16665,Bibliothèque nationale de France via Wikimedia Commons,public domain; the library has its own terms for commercial use,none
+../data/images/girona_101066.jpg,101066,Ajuntament de Girona via Europeana,public domain,none

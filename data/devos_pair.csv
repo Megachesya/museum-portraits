@@ -1,0 +1,14 @@
+feature,man,woman,source_man,source_woman,weight
+work,"Portrait d'un homme âgé de quarante-cinq ans","Portrait of a lady, aged 35",Louvre record,Sotheby's catalogue note / RKD,
+identifier,"Musée du Louvre, RF 2126 (room 802); RKDimages 283605","Sotheby's New York 2013, sale N08952, lot 163; RKDimages 11803",Louvre record; RKD,Sotheby's; RKD,
+attribution,"Cornelis de Vos (the Louvre writes that the evidence ""permet de proposer"" the attribution)",Cornelis de Vos,Louvre record,Sotheby's; RKD,
+date,1632,1632,inscription,inscription,selected for in the search
+age in inscription,45,35,inscription,inscription,selected for in the search
+inscription form and place,"ÆTAs 45 1632, upper left","ÆTAs 35 1632, upper left; one extra point, digits worn",Louvre record and image,Sotheby's image,independent of the search
+support,wood panel,wood panel,Louvre record,Sotheby's; RKD,
+height_cm,74,73.6,Louvre record,RKD,selected for in the search
+width_cm,54,53.6,Louvre record,RKD,selected for in the search
+marks on the reverse,"Antwerp brand and a panel maker's mark: second punch of Guiliam Gabron according to RKD (mark 262)","Antwerp brand and a panel maker's mark recorded as unknown in 1996 (RKD mark 1783)",Louvre record; RKD,Sotheby's; RKD,not compared: decisive test
+direction,turned towards her,turned towards him,image,image,"weak, common"
+coat of arms or name,none,none,image,image,
+provenance,"Rumine collection, Moscow (according to Demonts); Baron Basile de Schlichting, 800 roubles; bequest 1914","sale London 1996; Sotheby's New York 2013; offered by the Jack Kilgore gallery, New York, in March 2024; present place unknown",Louvre record,"RKD; Sotheby's; http://web.archive.org/web/20240330224525/https://www.kilgoregallery.com/artworks/categories/3/1061/",no common owner found

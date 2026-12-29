@@ -1,0 +1,32 @@
+[
+{
+  "f": "title",
+  "v": "Portrait of a 45 year old man",
+  "l": null
+},
+{
+  "f": "dim",
+  "v": "54",
+  "l": "http://vocab.getty.edu/aat/300055647"
+},
+{
+  "f": "dim",
+  "v": "74",
+  "l": "http://vocab.getty.edu/aat/300055644"
+},
+{
+  "f": "date",
+  "v": "1632",
+  "l": "1632"
+},
+{
+  "f": "artist",
+  "v": "https://data.rkd.nl/artists/81876",
+  "l": "Vos, Cornelis de"
+},
+{
+  "f": "owner",
+  "v": "https://data.rkd.nl/images/283605/provenance/transfer/1",
+  "l": "Musée du Louvre"
+}
+]

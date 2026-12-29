@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "Captions for five unnamed museum cards, and a question about two portraits by Cornelis de Vos: data and code"
+type: dataset
+authors:
+  - name: "Megachesya"
+    affiliation: "Independent researcher"
+repository-code: "https://github.com/Megachesya/museum-portraits"
+url: "https://github.com/Megachesya/museum-portraits"
+version: "1.0 (not peer reviewed)"
+date-released: "2026-12-29"
+license: CC-BY-NC-4.0
+keywords:
+  - "museum photographs"
+  - "carte de visite"
+  - "Rijksmuseum"
+  - "Nordiska museet"
+  - "Museu Frederic Marès"
+  - "Cornelis de Vos"
+  - "image matching"
+abstract: "Data, programs and documentation. Prepared with Claude (Anthropic); the author named above set the task and is responsible for publication. Licences of single parts: LICENSE.md."

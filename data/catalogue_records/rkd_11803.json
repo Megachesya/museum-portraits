@@ -1,0 +1,27 @@
+[
+ {
+  "f": "title",
+  "v": "Portrait of a 35-year-old woman, holding a pendant which depicts the crucifixion",
+  "l": null
+ },
+ {
+  "f": "dim",
+  "v": "53.6",
+  "l": "http://vocab.getty.edu/aat/300055647"
+ },
+ {
+  "f": "dim",
+  "v": "73.6",
+  "l": "http://vocab.getty.edu/aat/300055644"
+ },
+ {
+  "f": "date",
+  "v": "1632",
+  "l": "1632"
+ },
+ {
+  "f": "artist",
+  "v": "https://data.rkd.nl/artists/81876",
+  "l": "Vos, Cornelis de"
+ }
+]

@@ -1,0 +1,62 @@
+[
+{
+  "m": "https://data.rkd.nl/marks/262",
+  "a": "http://www.cidoc-crm.org/cidoc-crm/P190_has_symbolic_content",
+  "v": "Gabron's second punch (1626-1658+)"
+},
+{
+  "m": "https://data.rkd.nl/marks/261",
+  "a": "http://www.cidoc-crm.org/cidoc-crm/P190_has_symbolic_content",
+  "v": "branding iron no. 4"
+},
+{
+  "m": "https://data.rkd.nl/marks/1783",
+  "a": "http://www.cidoc-crm.org/cidoc-crm/P190_has_symbolic_content",
+  "v": "in sale London 1996 as an unknown maker's mark"
+},
+{
+  "m": "https://data.rkd.nl/marks/262",
+  "a": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
+  "v": "https://data.rkd.nl/artists/466377"
+},
+{
+  "m": "https://data.rkd.nl/marks/262",
+  "a": "http://www.cidoc-crm.org/cidoc-crm/P14i_performed",
+  "v": "https://data.rkd.nl/artists/466377/membership/1"
+},
+{
+  "m": "https://data.rkd.nl/marks/262",
+  "a": "http://www.cidoc-crm.org/cidoc-crm/P14i_performed",
+  "v": "https://data.rkd.nl/artists/466377/work/1"
+},
+{
+  "m": "https://data.rkd.nl/marks/262",
+  "a": "http://www.w3.org/2000/01/rdf-schema#label",
+  "v": "Gabron, Guiliam (I)"
+},
+{
+  "m": "https://data.rkd.nl/marks/262",
+  "a": "http://www.w3.org/ns/prov#generatedAtTime",
+  "v": "2026-05-27T13:41:47Z"
+},
+{
+  "m": "https://data.rkd.nl/marks/261",
+  "a": "http://www.cidoc-crm.org/cidoc-crm/P59i_is_located_on_or_within",
+  "v": "https://data.rkd.nl/images/283605"
+},
+{
+  "m": "https://data.rkd.nl/marks/1782",
+  "a": "http://www.cidoc-crm.org/cidoc-crm/P59i_is_located_on_or_within",
+  "v": "https://data.rkd.nl/images/11803"
+},
+{
+  "m": "https://data.rkd.nl/marks/1783",
+  "a": "http://www.cidoc-crm.org/cidoc-crm/P59i_is_located_on_or_within",
+  "v": "https://data.rkd.nl/images/11803"
+},
+{
+  "m": "https://data.rkd.nl/marks/262",
+  "a": "http://www.cidoc-crm.org/cidoc-crm/P59i_is_located_on_or_within",
+  "v": "https://data.rkd.nl/images/283605"
+}
+]
